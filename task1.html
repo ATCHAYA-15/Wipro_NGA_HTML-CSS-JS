@@ -1,0 +1,20 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Task 1 - Fetch API</title>
+</head>
+<body>
+    <h2>Check Console for Output</h2>
+
+    <script>
+        fetch("https://dummy.restapiexample.com/api/v1/employees")
+            .then(response => response.json())
+            .then(data => {
+                console.log("Employee Data:", data);
+            })
+            .catch(error => {
+                console.error("Error fetching data:", error);
+            });
+    </script>
+</body>
+</html>
